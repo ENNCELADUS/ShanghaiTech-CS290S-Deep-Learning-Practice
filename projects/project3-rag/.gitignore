@@ -1,0 +1,55 @@
+.DS_Store
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environments and local config
+.venv/
+venv/
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Generated RAG artifacts and raw crawl outputs
+data/raw/
+data/texts/
+data/collection_runs/
+data/merged/
+data/rag/
+data/archive/
+data/*.sqlite
+data/*.sqlite-*
+
+# Generated evaluation outputs
+data/eval/run_*.jsonl
+data/eval/retrieval_pilot_*.jsonl
+data/eval/retrieval_pilot_*.md
+data/eval/gap_notes_*.md
+data/eval/**/job.err
+data/eval/**/job.out
+data/eval/**/job.pid
+!data/eval/retrieval_pilot_manifest_*.jsonl
+
+# Generated report/presentation exports
+/presentation.mov
+/report.pdf
+/results_before_after_generation.xlsx
+/report/slides/
+
+# Large files
+*.tar
+*.zip
+
+# Local models and databases
+models/
